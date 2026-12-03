@@ -76,25 +76,7 @@ Instead of a fabricated PCB, the ESP32-S3 + TMC2209 motor/encoder controller is 
 
 ## Bill of Materials (BOM)
 
-The full BOM with direct links to every part is available in [`bom.csv`](./bom.csv). Nearly all mechanical, drive and sensor components are already owned and built into the r0.2 prototype - the grant request covers only the compute upgrade needed for r0.3.
-
-| Item | Qty | Status | Est. Cost (Grant) |
-| :--- | :---: | :--- | :---: |
-| **NVIDIA Jetson Orin Nano Super Developer Kit (8 GB)** | 1 | **Needed (Grant) + shipping/taxes** | ~$525 |
-| HackRF One + UWB Omni-Antenna | 1 | Already owned | 0 $ |
-| RPLidar C1 | 1 | Already owned | 0 $ |
-| Luxonis OAK-D Lite | 1 | Already owned (used) | 0 $ |
-| BNO085 9-DOF IMU | 1 | Already owned | 0 $ |
-| ESP32-S3 Zero | 1 | Already owned | 0 $ |
-| TMC2209 Stepper Motor Driver | 2 | Already owned | 0 $ |
-| NEMA 14 Stepper Motor (42 mm) | 2 | Already owned | 0 $ |
-| AS5600 Magnetic Encoder | 2 | Already owned | 0 $ |
-| Metal GT2 Pulleys & Timing Belts (1.77:1) | 2 | Already owned | 0 $ |
-| 50 mm TPE Wheels | 2 | Already owned | 0 $ |
-| USB-C PD Powerbank (20V/15V) + PD Trigger Board | 1 | Already owned | 0 $ |
-| 5V 10A Buck Converter | 1 | Already owned | 0 $ |
-| 3D-Printed Chassis (PETG, PA12-CF, TPU 95A) & M3/M2.5 Hardware/Threaded inserts | 2 | Already owned | 0 $ |
-| **Total Requested from Grant** | | | **~$525** |
+The full BOM with direct links to every part is available in [`bom.csv`](./bom.csv).
 
 ---
 
