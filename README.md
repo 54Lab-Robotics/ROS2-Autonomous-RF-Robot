@@ -80,7 +80,7 @@ The full BOM with direct links to every part is available in [`bom.csv`](./bom.c
 
 | Item | Qty | Status | Est. Cost (Grant) |
 | :--- | :---: | :--- | :---: |
-| **NVIDIA Jetson Orin Nano Super Developer Kit (8 GB)** | 1 | **Needed (Grant) + shipping/taxes** | ~$550 |
+| **NVIDIA Jetson Orin Nano Super Developer Kit (8 GB)** | 1 | **Needed (Grant) + shipping/taxes** | ~$525 |
 | HackRF One + UWB Omni-Antenna | 1 | Already owned | 0 $ |
 | RPLidar C1 | 1 | Already owned | 0 $ |
 | Luxonis OAK-D Lite | 1 | Already owned (used) | 0 $ |
@@ -94,7 +94,7 @@ The full BOM with direct links to every part is available in [`bom.csv`](./bom.c
 | USB-C PD Powerbank (20V/15V) + PD Trigger Board | 1 | Already owned | 0 $ |
 | 5V 10A Buck Converter | 1 | Already owned | 0 $ |
 | 3D-Printed Chassis (PETG, PA12-CF, TPU 95A) & M3/M2.5 Hardware/Threaded inserts | 2 | Already owned | 0 $ |
-| **Total Requested from Grant** | | | **~$550** |
+| **Total Requested from Grant** | | | **~$525** |
 
 ---
 
