@@ -1,5 +1,5 @@
 Part Name,Quantity,Unit Price (USD),Status,Link,Secondary Link,Notes
-NVIDIA Jetson Orin Nano Super Developer Kit (8GB),1,399.00,Grant,https://www.sparkfun.com/nvidia-jetson-orin-nano-developer-kit.html,,"EU distributors (e.g. Reichelt) are currently ~650-750 EUR and out of stock until mid-Dec, so importing from SparkFun is cheaper and faster."
+NVIDIA Jetson Orin Nano Super Developer Kit (8GB),1,494.48,Grant,https://www.sparkfun.com/nvidia-jetson-orin-nano-developer-kit.html,
 US Shipping + 19% German Import VAT & Brokerage (est.),1,150.00,Grant,,,"Estimated international shipping and 19% import VAT for the Jetson."
 HackRF One SDR + UWB Omni-Antenna,1,148.25,Already owned,https://www.hgeek.com/products/hamgeek-hackrf-one-r9-v2-0-0-1mhz-6ghz-software-defined-radio-platform-gps-simulator-w-shell-4-antennas?variant=44144457842853,https://www.amazon.de/dp/B0DV547LZM,
 RPLidar C1,1,86.70,Already owned,https://www.amazon.de/dp/B0CNXLJJ61,,
@@ -14,4 +14,4 @@ AS5600 Magnetic Encoder,2,8.93,Already owned,https://www.amazon.de/dp/B0B778L7T3
 USB-C PD Powerbank (65W/20V),1,54.50,Already owned,https://www.amazon.de/dp/B0CXDXP8VR,,
 5V 10A Buck Converter,1,21.80,Already owned,https://www.amazon.de/dp/B09B7ZD7K3,,
 PETG / PA12-CF / TPU 95A Filament & Fasteners,1,100.00,Already owned,,,"Estimated total for filament and M2.5/M3 hardware"
-Total Grant Cost (USD),,549.00,Grant,,,"Jetson ($399) + est. shipping/import VAT ($150)"
+Total Grant Cost (USD),,522.00,Grant,,,"Jetson ($495) + shipping ($27)"
