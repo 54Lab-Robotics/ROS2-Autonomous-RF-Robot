@@ -8,9 +8,13 @@
 [![ROS2](https://img.shields.io/badge/ROS2-Jazzy-22314E?style=flat-square&logo=ros)](https://docs.ros.org/en/jazzy/)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Edge AI](https://img.shields.io/badge/Jetson-Orin-nano)]()
-[![Hardware](https://img.shields.io/badge/Revision-r0.3.1-2ea44f?style=flat-square)]()
+[![Hardware](https://img.shields.io/badge/Revision-r0.3.5-2ea44f?style=flat-square)]()
 
-**r0.2/r0.3.x** (newest)
+**r0.3.5** (newest – SICK picoScan150 Pro LOC)
+<br><br>
+<img src="assets/render_r0.3.5.png" alt="Rover Rev 0.3.5 CAD Render with SICK picoScan150 Pro LOC" width="60%" />
+
+**r0.2/r0.3.1**
 <br><br>
 <img src="assets/render_v02.png" alt="Rover Rev 0.2 CAD Render with OAK-D Lite and TPU Bumper" width="48%" />
 <img src="assets/cad-screen.png" alt="Rover Rev 0.3 CAD Picture with Jetson Orin Nano" width="48%" />
@@ -37,16 +41,16 @@ Our physical r0.2 prototype currently runs on a Raspberry Pi 5 (1 GB). Even when
 
 ## System Architecture
 
-### Hardware Stack (r0.3)
+### Hardware Stack (r0.3.5)
 | Subsystem | Components |
 | :--- | :--- |
 | **Compute & Edge AI** | NVIDIA Jetson Orin Nano Super (upgrading from r0.2 Raspberry Pi 5 1 GB) |
 | **SDR + Antenna** | HackRF One + UWB Omni-Antenna |
-| **SLAM & Vision** | RPLidar C1 + Luxonis OAK-D Lite (Stereo Depth) + BNO085 (IMU) |
+| **SLAM & Vision** | SICK picoScan150 Pro LOC (upgraded from RPLidar C1) + Luxonis OAK-D Lite (Stereo Depth) + Built-in IMU / BNO085 |
 | **Drivetrain** | 2× NEMA 14 (42 mm), 1.77:1 metal GT2 pulley drive, 50 mm TPE wheels, 2× AS5600 magnetic encoders |
 | **Motor Control** | ESP32-S3 Zero + 2× TMC2209 stepper drivers |
 | **Power** | USB-C PD Powerbank + 5V 10A Buck Converter |
-| **Chassis** | Custom 3D-printed PETG multi-deck frame, PA12-CF motor mounts (heat/rigidity), TPU 95A front bumper |
+| **Chassis** | Custom 3D-printed PETG multi-deck frame (updated r0.3.5 top plate for picoScan100 series), PA12-CF motor mounts (heat/rigidity), TPU 95A front bumper |
 
 ### Software Stack
 - **OS & Middleware:** Ubuntu 24.04 LTS, ROS2 Jazzy
@@ -62,6 +66,7 @@ Our physical r0.2 prototype currently runs on a Raspberry Pi 5 (1 GB). Even when
 | **Rev. 0.1 Physical Prototype** | ![100%](https://geps.dev/progress/100) | **Completed:** Initial chassis build and mechanical validation. |
 | **Rev. 0.2 Physical Prototype** | ![100%](https://geps.dev/progress/85) | **Completed:** Integrated OAK-D Lite mount, custom TPU 95A camera bumper and upgraded to metal GT2 pulleys to eliminate backlash. |
 | **Rev. 0.3 CAD Prototype** | ![100%](https://geps.dev/progress/95) | Redesigned the CAD to fit an NVIDIA Jetson Orin Nano, raised the main compute deck by 5 mm for proper fan clearance and cleaned up all CAD assembly naming and structure. |
+| **Rev. 0.3.5 CAD Update** | ![100%](https://geps.dev/progress/100) | **Completed:** Updated top plate for the SICK picoScan100 series and integrated the SICK picoScan150 Pro LOC into the assembly. |
 | **Autonomous Navigation (Nav2 & SLAM)** | ![85%](https://geps.dev/progress/95) | **Finalizing:** 2D LiDAR SLAM, DepthAI integration & sub-0.2ms telemetry link validated; fine-tuning odometry with metal pulleys. |
 | **RF Signal Classification (CNN & Calibration)** | ![10%](https://geps.dev/progress/20) | **In Progress:** Pipeline architecture set up; 360° antenna calibration routine using 2.4 GHz BLE Beacon reference source underway |
 
@@ -88,7 +93,6 @@ Power on via the USB-C PD powerbank → launch ROS2 SLAM/Nav2 + HackRF capture n
 **Team:**
 - **Ben Bluhm** – Lead Developer
 - **Laura Übele** – Developer
-- **Miriam Hohenberger** – Developer
 - **Email:** [hello@54lab.dev](mailto:hello@54lab.dev)
 
 **Get in Touch & Follow the Build:**
@@ -107,4 +111,3 @@ Power on via the USB-C PD powerbank → launch ROS2 SLAM/Nav2 + HackRF capture n
 ├── firmware/      # ESP32-S3 motor/encoder firmware
 ├── ros2_ws/       # Code from our ROS2 Workspace 
 └── bom.csv        # Full Bill of Materials with links
-```
