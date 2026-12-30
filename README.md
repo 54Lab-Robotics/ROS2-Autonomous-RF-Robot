@@ -17,7 +17,7 @@
 **r0.2/r0.3.1**
 <br><br>
 <img src="assets/render_v02.png" alt="Rover Rev 0.2 CAD Render with OAK-D Lite and TPU Bumper" width="48%" />
-<img src="assets/cad-screen.png" alt="Rover Rev 0.3 CAD Picture with Jetson Orin Nano" width="48%" />
+<img src="assets/cad-screen.png" alt="Rover Rev 0.3 CAD Picture with Jetson Orin Nano support" width="48%" />
 
 **r0.1** (legacy)
 <br><br>
@@ -35,16 +35,12 @@ This rover combines a **HackRF One** Software Defined Radio (SDR) with autonomou
 
 Wireless interference in schools, offices, and homes is invisible, yet almost everything relies on the 2.4 / 5 GHz and 868 MHz bands. We wanted to build a practical tool for **Jugend forscht 2026/2027** that can autonomously drive through a building and show where different protocols are active, where dead zones are and where signals interfere.
 
-**Why Revision 0.3 upgrades to an NVIDIA Jetson Orin Nano:**  
-Our physical r0.2 prototype currently runs on a Raspberry Pi 5 (1 GB). Even when offloading compute over Wi-Fi, the live stereo depth stream from the OAK-D Lite and SLAM are already pushing it to its limits, so adding a continuous HackRF stream plus real-time CNN inference simply won't fit in 1 GB RAM or over Wi-Fi bandwidth.
-
-
 ## System Architecture
 
 ### Hardware Stack (r0.3.5)
 | Subsystem | Components |
 | :--- | :--- |
-| **Compute & Edge AI** | NVIDIA Jetson Orin Nano Super (upgrading from r0.2 Raspberry Pi 5 1 GB) |
+| **Compute & Edge AI** | Raspberry Pi 5 8GB + Hailo 8l |
 | **SDR + Antenna** | HackRF One + UWB Omni-Antenna |
 | **SLAM & Vision** | SICK picoScan150 Pro LOC (upgraded from RPLidar C1) + Luxonis OAK-D Lite (Stereo Depth) + Built-in IMU / BNO085 |
 | **Drivetrain** | 2× NEMA 14 (42 mm), 1.77:1 metal GT2 pulley drive, 50 mm TPE wheels, 2× AS5600 magnetic encoders |
@@ -56,7 +52,7 @@ Our physical r0.2 prototype currently runs on a Raspberry Pi 5 (1 GB). Even when
 - **OS & Middleware:** Ubuntu 24.04 LTS, ROS2 Jazzy
 - **SLAM, Vision & Navigation:** Cartographer ROS, Nav2, DepthAI ROS
 - **Signal Processing:** GNU Radio, SciPy, NumPy (SigMF standard)
-- **Machine Learning:** TensorFlow 2, Keras
+- **Machine Learning:** PyTorch
   
 
 ### Project Status & Roadmap (Work in Progress)
